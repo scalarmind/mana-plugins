@@ -11,7 +11,7 @@
       "name": "mana",
       "source": "./",
       "description": "Mana Memory: governed team memory for Claude Code. It connects the Mana MCP server, gives the storing rules at session start, asks for a storing checkpoint before a stop, and installs the Mana skills.",
-      "version": "1.0.0"
+      "version": "1.0.2"
     }
   ]
 }

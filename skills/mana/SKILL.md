@@ -79,10 +79,11 @@ session, or the client did not surface the instructions, call
    `text`, and the `memoryKey` that names the record: `learning/<slug>`,
    `idea/<slug>`, `config/<area>/<name>`, or `note/<slug>` when no family
    fits. A write without a key is refused.
-2. Name the `audience` only to narrow it: a personal memory is private by
-   default; `learning/`, `idea/`, `config/` and `highlight/` keys reach the
-   whole organization by default; access segment ids or organization nodes
-   (`org:finance`) name one team. Add `classification: confidential` when
+2. Name the `audience` only to change the default: a personal memory is
+   private by default, and so are `idea/` and `note/` keys; `learning/`,
+   `config/` and `highlight/` keys reach the whole organization by default;
+   access segment ids or organization nodes (`org:finance`) name one team,
+   and `tenant` shares an `idea/` or `note/` record. Add `classification: confidential` when
    only cleared readers may see the statement.
 3. Read `outcome`: `created` or `corrected` means stored; `existing` means
    the same statement is already there, so do not retry.
