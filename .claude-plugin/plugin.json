@@ -1,7 +1,7 @@
 {
   "name": "mana",
-  "version": "1.0.2",
-  "description": "Mana Memory: governed team memory for Claude Code. It connects the Mana MCP server, gives the storing rules at session start, asks for a storing checkpoint before a stop, and installs the Mana skills.",
+  "version": "1.0.3",
+  "description": "Mana Memory: governed team memory for Claude Code. It connects the Mana MCP server, gives the storing rules at session start, asks for a storing checkpoint before a stop, and adds /mana and two more skills that Mana serves after the sign-in.",
   "author": {
     "name": "ScalarMind",
     "email": "contact@scalarmind.com",
@@ -10,7 +10,7 @@
   "homepage": "https://mana.scalarmind.com",
   "privacyPolicyUrl": "https://mana.scalarmind.com/privacy",
   "repository": "https://github.com/mathieubrglt/mana-plugins",
-  "license": "MIT",
+  "license": "LicenseRef-Mana-Skills",
   "keywords": [
     "memory",
     "knowledge",

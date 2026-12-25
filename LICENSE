@@ -1,21 +1,25 @@
-MIT License
+Mana skills licence, https://mana.scalarmind.com/docs/skills-licence
 
-Copyright (c) 2026 ScalarMind
+This licence covers the skills of Mana. They are the skills under `mana-library/` in Mana, and a person reads them with an account. The licence also covers the hook scripts, the storing rules, the notes and the manifests of the Mana plugin, and on this page a skill means each of these too. ScalarMind makes them, and keeps every right that this page does not give. This is the version of 25 December 2026.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+A Mana user is a person or a company that has a Mana account, or a member of an organization that has one.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+## What a Mana user may do
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+A Mana user may use, copy and change a skill of Mana, free of charge, for their own work, for the work of their organization, and for the agents that do that work.
+
+You may let your contractors and the AI services that you use process a copy for your own work. You may not publish, sell or give a copy to anyone else, or include one in a product or service that you offer. A changed skill is a copy too. Keep the licence line in each copy.
+
+## Without an account
+
+Without a Mana account, you can see what each skill brings on the skills page (https://mana.scalarmind.com/skills). You may read the Mana plugin, and install it to create your account with it. If the text of a skill reached you another way, you may not use, copy, change or publish it, unless you work for a Mana user as the section above allows. If you received a copy under another licence, such as the MIT licence of the Mana plugin up to version 1.0.2, that licence still applies to that copy.
+
+## When the permission ends
+
+The permission ends when you no longer have a Mana account and are no longer a member of an organization that has one. Within 30 days, stop using the skills and delete the copies that you control. You keep the text that you wrote yourself and the results of your work.
+
+## No warranty
+
+The skills come as they are, with no warranty. Read a skill before your agent follows it. As far as the law allows, ScalarMind is not liable for the result of a skill. Nothing here takes away a right that you have by law.
+
+To ask for another permission, write to support (https://mana.scalarmind.com/support).
