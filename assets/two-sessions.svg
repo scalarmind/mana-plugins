@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 370" width="620" height="370" role="img" aria-label="A drawing of two Claude Code sessions that share one memory">
+<style>
+.m{font:17px ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;white-space:pre}
+.s{font:17px -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+.b{font-weight:600}
+.window{fill:#ffffff;stroke:#d5d0c5}
+.bar{fill:#f3f1ec;stroke:#d5d0c5}
+.text{fill:#10213f}
+.day{fill:#5b6475}
+.tool{fill:#1f5fbf}
+.done{fill:#2e6b4f}
+@media (prefers-color-scheme:dark){
+.window{fill:#151b26;stroke:#3a4558}
+.bar{fill:#1e2634;stroke:#3a4558}
+.text{fill:#eef1f6}
+.day{fill:#a3adbd}
+.tool{fill:#8ab8ff}
+.done{fill:#8fd0ae}
+}
+</style>
+<rect x="1" y="1" width="618" height="156" rx="10" class="window"/>
+<path d="M1 41V11a10 10 0 0 1 10-10H609a10 10 0 0 1 10 10V41Z" class="bar"/>
+<text x="20" y="27" class="s b text">Nora, in Claude Code</text><text x="600" y="27" class="s day" text-anchor="end">Monday</text>
+<text x="20" y="73" class="m text">&gt; A wrong reading is marked, never deleted.</text>
+<text x="20" y="111" class="m tool">mana  remember</text>
+<text x="20" y="137" class="m done">&#10003; Stored: learning/wrong-readings, for everyone</text>
+<rect x="1" y="175" width="618" height="194" rx="10" class="window"/>
+<path d="M1 215V185a10 10 0 0 1 10-10H609a10 10 0 0 1 10 10V215Z" class="bar"/>
+<text x="20" y="201" class="s b text">Ana, in Claude Code</text><text x="600" y="201" class="s day" text-anchor="end">Thursday</text>
+<text x="20" y="247" class="m text">&gt; Clean the readings before the map goes out.</text>
+<text x="20" y="285" class="m tool">mana  search "wrong readings"</text>
+<text x="20" y="311" class="m done">&#10003; Found: learning/wrong-readings, from Nora</text>
+<text x="20" y="349" class="m text">The wrong rows are marked, and none is deleted.</text>
+</svg>
